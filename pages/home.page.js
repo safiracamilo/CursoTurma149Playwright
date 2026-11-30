@@ -23,3 +23,4 @@ class HomePage{
 }//fecha a classe 
 
 export default HomePage // Torna a classe visivel
+//module.exports = { HomePage }

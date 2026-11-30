@@ -9,5 +9,6 @@ test('Comprar Passagem com sucesso', async ({ page }) => {
  await page.locator('#email').fill('safira@email.com');
  await page.locator('#password').fill('safira123');
  await page.locator('.btn-primary').click();
- await page.goto('https://blazedemo.com/login');
+ 
+
   });
